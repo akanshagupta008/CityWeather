@@ -1,0 +1,17 @@
+.SearchBox{
+    display: flex;
+    justify-content: center;
+}
+
+.search{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin-bottom: 1rem;
+    width: 350px !important;
+}
+
+.Search-input{
+    width: 80% !important;
+}
+ 
